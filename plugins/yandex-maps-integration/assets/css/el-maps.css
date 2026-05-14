@@ -1,0 +1,110 @@
+/* ============================================================
+   Map containers
+   ============================================================ */
+
+.el-map {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  background: #e8e8e8;
+}
+
+.el-map--cluster {
+  margin-bottom: 2rem;
+}
+
+/* ============================================================
+   Info balloon
+   ============================================================ */
+
+.el-balloon {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: 280px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+  padding: 1rem 1.25rem 1.25rem;
+  font-family: inherit;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.el-balloon__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.625rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #888;
+  padding: 0;
+  line-height: 1;
+}
+
+.el-balloon__close:hover {
+  color: #333;
+}
+
+.el-balloon__title {
+  display: block;
+  font-size: 0.975rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 0.3rem;
+  padding-right: 1.25rem;
+}
+
+.el-balloon__address {
+  color: #555;
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+}
+
+.el-balloon__rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.8rem;
+  color: #444;
+}
+
+.el-balloon__stars {
+  color: #f0a500;
+  letter-spacing: 1px;
+}
+
+.el-balloon__reviews {
+  color: #888;
+}
+
+.el-balloon__link {
+  display: inline-block;
+  color: #c0392b;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.825rem;
+}
+
+.el-balloon__link:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 600px) {
+  .el-balloon {
+    width: calc(100% - 2rem);
+    left: 1rem;
+    transform: none;
+    bottom: 1rem;
+  }
+}

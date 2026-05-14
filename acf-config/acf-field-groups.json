@@ -1,0 +1,361 @@
+[
+  {
+    "key": "group_el_identity_geography",
+    "title": "1. Идентификация и география",
+    "fields": [
+      {
+        "key": "field_el_yandex_id",
+        "label": "Yandex Maps ID",
+        "name": "yandex_id",
+        "type": "text",
+        "instructions": "ID организации в Яндекс Картах. Используется для получения фото и отзывов.",
+        "required": 1,
+        "placeholder": "например: 73878029973",
+        "wrapper": { "width": "50" }
+      },
+      {
+        "key": "field_el_address",
+        "label": "Адрес",
+        "name": "address",
+        "type": "text",
+        "instructions": "Полный почтовый адрес.",
+        "required": 0,
+        "wrapper": { "width": "50" }
+      },
+      {
+        "key": "field_el_postal_code",
+        "label": "Индекс",
+        "name": "postal_code",
+        "type": "text",
+        "instructions": "Почтовый индекс (заполнен у 23% записей).",
+        "required": 0,
+        "wrapper": { "width": "25" }
+      },
+      {
+        "key": "field_el_latitude",
+        "label": "Широта",
+        "name": "latitude",
+        "type": "text",
+        "instructions": "Географическая широта (WGS84). Заполнена у 100% записей.",
+        "required": 1,
+        "placeholder": "например: 56.116648",
+        "wrapper": { "width": "25" }
+      },
+      {
+        "key": "field_el_longitude",
+        "label": "Долгота",
+        "name": "longitude",
+        "type": "text",
+        "instructions": "Географическая долгота (WGS84). Заполнена у 100% записей.",
+        "required": 1,
+        "placeholder": "например: 35.923893",
+        "wrapper": { "width": "25" }
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "equestrian_location"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  },
+
+  {
+    "key": "group_el_contacts",
+    "title": "2. Контакты",
+    "fields": [
+      {
+        "key": "field_el_phone_main",
+        "label": "Телефон (городской)",
+        "name": "phone_main",
+        "type": "text",
+        "instructions": "Стационарный телефон (заполнен у 28% записей).",
+        "required": 0,
+        "wrapper": { "width": "50" }
+      },
+      {
+        "key": "field_el_phone_mobile",
+        "label": "Мобильный телефон",
+        "name": "phone_mobile",
+        "type": "text",
+        "instructions": "Мобильный телефон (заполнен у 86% записей).",
+        "required": 0,
+        "wrapper": { "width": "50" }
+      },
+      {
+        "key": "field_el_email",
+        "label": "Email",
+        "name": "email",
+        "type": "text",
+        "instructions": "Email-адрес(а). Может содержать несколько адресов через запятую.",
+        "required": 0,
+        "wrapper": { "width": "50" }
+      },
+      {
+        "key": "field_el_website",
+        "label": "Сайт",
+        "name": "website",
+        "type": "url",
+        "instructions": "Основной сайт организации. Берётся первый URL из поля Сайт базы данных.",
+        "required": 0,
+        "wrapper": { "width": "50" }
+      },
+      {
+        "key": "field_el_working_hours",
+        "label": "Время работы",
+        "name": "working_hours",
+        "type": "textarea",
+        "instructions": "Расписание работы. Заполнено у 97% записей.",
+        "required": 0,
+        "rows": 3,
+        "wrapper": { "width": "50" }
+      },
+      {
+        "key": "field_el_payment_methods",
+        "label": "Способы оплаты",
+        "name": "payment_methods",
+        "type": "textarea",
+        "instructions": "Способы оплаты (заполнено у 51% записей).",
+        "required": 0,
+        "rows": 3,
+        "wrapper": { "width": "50" }
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "equestrian_location"
+        }
+      ]
+    ],
+    "menu_order": 1,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  },
+
+  {
+    "key": "group_el_social_media",
+    "title": "3. Социальные сети",
+    "fields": [
+      {
+        "key": "field_el_social_whatsapp",
+        "label": "WhatsApp",
+        "name": "social_whatsapp",
+        "type": "url",
+        "instructions": "Ссылка на WhatsApp (wa.me/...). Заполнено у 39% записей.",
+        "required": 0,
+        "wrapper": { "width": "33" }
+      },
+      {
+        "key": "field_el_social_viber",
+        "label": "Viber",
+        "name": "social_viber",
+        "type": "url",
+        "instructions": "Ссылка на Viber (viber.click/...). Заполнено у 12% записей.",
+        "required": 0,
+        "wrapper": { "width": "33" }
+      },
+      {
+        "key": "field_el_social_telegram",
+        "label": "Telegram",
+        "name": "social_telegram",
+        "type": "url",
+        "instructions": "Ссылка на Telegram (t.me/...). Берётся первая ссылка. Заполнено у 39% записей.",
+        "required": 0,
+        "wrapper": { "width": "33" }
+      },
+      {
+        "key": "field_el_social_vk",
+        "label": "ВКонтакте",
+        "name": "social_vk",
+        "type": "url",
+        "instructions": "Ссылка на страницу ВКонтакте. Заполнено у 79% записей.",
+        "required": 0,
+        "wrapper": { "width": "33" }
+      },
+      {
+        "key": "field_el_social_ok",
+        "label": "Одноклассники",
+        "name": "social_ok",
+        "type": "url",
+        "instructions": "Ссылка на Одноклассники. Заполнено у 6% записей.",
+        "required": 0,
+        "wrapper": { "width": "33" }
+      },
+      {
+        "key": "field_el_social_youtube",
+        "label": "YouTube",
+        "name": "social_youtube",
+        "type": "url",
+        "instructions": "Ссылка на YouTube-канал. Берётся первая ссылка. Заполнено у 18% записей.",
+        "required": 0,
+        "wrapper": { "width": "33" }
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "equestrian_location"
+        }
+      ]
+    ],
+    "menu_order": 2,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  },
+
+  {
+    "key": "group_el_yandex_ratings",
+    "title": "4. Рейтинг Яндекс (снимок из БД)",
+    "fields": [
+      {
+        "key": "field_el_rating_score",
+        "label": "Рейтинг",
+        "name": "rating_score",
+        "type": "number",
+        "instructions": "Средний рейтинг (0–5). Снимок из исходной базы данных, обновляется парсером.",
+        "required": 0,
+        "min": 0,
+        "max": 5,
+        "step": "0.1",
+        "wrapper": { "width": "33" }
+      },
+      {
+        "key": "field_el_rating_count",
+        "label": "Количество оценок",
+        "name": "rating_count",
+        "type": "number",
+        "instructions": "Общее число оценок на Яндекс Картах.",
+        "required": 0,
+        "min": 0,
+        "wrapper": { "width": "33" }
+      },
+      {
+        "key": "field_el_review_count",
+        "label": "Количество отзывов",
+        "name": "review_count",
+        "type": "number",
+        "instructions": "Число текстовых отзывов на Яндекс Картах.",
+        "required": 0,
+        "min": 0,
+        "wrapper": { "width": "33" }
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "equestrian_location"
+        }
+      ]
+    ],
+    "menu_order": 3,
+    "position": "side",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  },
+
+  {
+    "key": "group_el_media",
+    "title": "5. Медиа (заполняется парсером Яндекс Карт)",
+    "fields": [
+      {
+        "key": "field_el_photos",
+        "label": "Фотогалерея",
+        "name": "photos",
+        "type": "gallery",
+        "instructions": "Фотографии, скачанные с Яндекс Карт по yandex_id. Не редактируйте вручную — перезапишется парсером.",
+        "required": 0,
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "key": "field_el_reviews",
+        "label": "Отзывы",
+        "name": "reviews",
+        "type": "repeater",
+        "instructions": "Отзывы с Яндекс Карт. Заполняется автоматически парсером.",
+        "required": 0,
+        "min": 0,
+        "max": 0,
+        "layout": "block",
+        "button_label": "Добавить отзыв",
+        "sub_fields": [
+          {
+            "key": "field_el_review_author",
+            "label": "Автор",
+            "name": "author",
+            "type": "text",
+            "wrapper": { "width": "33" }
+          },
+          {
+            "key": "field_el_review_rating",
+            "label": "Оценка",
+            "name": "rating",
+            "type": "number",
+            "min": 1,
+            "max": 5,
+            "wrapper": { "width": "33" }
+          },
+          {
+            "key": "field_el_review_date",
+            "label": "Дата",
+            "name": "date",
+            "type": "date_picker",
+            "display_format": "d.m.Y",
+            "return_format": "Y-m-d",
+            "wrapper": { "width": "33" }
+          },
+          {
+            "key": "field_el_review_text",
+            "label": "Текст отзыва",
+            "name": "text",
+            "type": "textarea",
+            "rows": 4,
+            "wrapper": { "width": "100" }
+          }
+        ]
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "equestrian_location"
+        }
+      ]
+    ],
+    "menu_order": 4,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  }
+]
